@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Experiment-3.2/static/css/main.c6255774.css",
+    "main.js": "/Experiment-3.2/static/js/main.2d24defa.js",
+    "static/js/453.b675b650.chunk.js": "/Experiment-3.2/static/js/453.b675b650.chunk.js",
+    "index.html": "/Experiment-3.2/index.html",
+    "main.c6255774.css.map": "/Experiment-3.2/static/css/main.c6255774.css.map",
+    "main.2d24defa.js.map": "/Experiment-3.2/static/js/main.2d24defa.js.map",
+    "453.b675b650.chunk.js.map": "/Experiment-3.2/static/js/453.b675b650.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c6255774.css",
+    "static/js/main.2d24defa.js"
+  ]
+}
